@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lozu web ❤️</title>
+
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0; 
+      padding: 0; 
+      background: #000;
+      color: white; 
+    }
+
+    header { 
+      background: #8B0000;
+      padding: 20px; 
+      text-align: center; 
+      color: white; 
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav { 
+      background: #111; 
+      padding: 10px; 
+      display: flex; 
+      justify-content: center; 
+      gap: 20px; 
+      flex-wrap: wrap;
+    }
+
+    nav a { 
+      color: #ff3b3b; 
+      text-decoration: none; 
+      font-weight: bold; 
+      background: #330000;
+      padding: 8px 15px;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      background: #550000;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      display: none;
+    }
+
+    section.active { display: block; }
+
+    h2 { 
+      color: #ff3b3b;
+      text-align: center;
+    }
+
+    .msg { margin-bottom: 10px; }
+
+    .msg-btn { 
+      width: 100%; 
+      text-align: left; 
+      padding: 10px; 
+      background: #330000; 
+      border: 1px solid #8B0000; 
+      border-radius: 6px; 
+      cursor: pointer; 
+      font-weight: bold; 
+      color: white;
+      transition: 0.3s;
+    }
+
+    .msg-btn:hover { background: #550000; }
+
+    .msg-content { 
+      display: none; 
+      padding: 10px; 
+      background: #111; 
+      margin-top: 5px; 
+      border-radius: 6px; 
+      border-left: 3px solid #ff3b3b;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #8B0000;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>Con todo mi amor ❤️</header>
+
+  <nav>
+    <a href="#amor">Amor</a>
+    <a href="#animo">(Cuando lo necesites recordar)</a>
+    <a href="#graciosos">Mensadas</a>
+    <a href="#perros">Nuestros Hijos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#emergencias">Un pedacito del cielo</a>
+  </nav>
+
+  <!-- AMOR -->
+  <section id="amor">
+    <h2>Mensajes de Amor</h2>
+    <div class="msg"><button class="msg-btn">Mensaje 1</button><div class="msg-content">Te amo muchísimo ❤️</div></div>
+    <div class="msg"><button class="msg-btn">Mensaje 2</button><div class="msg-content">Eres mi luz</div></div>
+    <div class="msg"><button class="msg-btn">Mensaje 3</button><div class="msg-content">Eres mi mundo</div></div>
+    <div class="msg"><button class="msg-btn">Mensaje 4</button><div class="msg-content">Eres lo mejor que me ha pasado en la vida, corazón</div></div>
+    <div class="msg"><button class="msg-btn">Mensaje 5</button><div class="msg-content">Mi mundo sería el más aburrido sin ti</div></div>
+    <div class="msg"><button class="msg-btn">Mensaje 6</button><div class="msg-content">Mi mundo está en completa oscuridad si tú no estás en él</div></div>
+  </section>
+
+  <section id="animo">
+    <h2>Recuerda corazón</h2>
+    <div class="msg"><button class="msg-btn">Recordatorio 1</button><div class="msg-content">Confía en ti amor...todo lo que te propones lo logras</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 2</button><div class="msg-content">Eres fuerte, capaz y brillante...nunca dudes de ti</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 3</button><div class="msg-content">Estoy contigo en cada paso mi amor (no estas solita)</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 4</button><div class="msg-content">Eres un ejemplo a seguir, eres la voz e inspiración no solo de muchas mujeres sino de muchas personas!!!</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 5</button><div class="msg-content">Eres la persona más fuerte y valiente que conozco</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 6</button><div class="msg-content">Tú eres luz en un mundo lleno de oscuridad y si el mundo no lo ve así es porque es demasiado pequeño para tu enorme corazón</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 7</button><div class="msg-content">Estoy muy orgulloso de ti mi vida, me enorgullese un chingo poder decir que tú eres mi novia, mi compañera, mi mejor amiga y mi futura esposa...(mi alma gemela)</div></div>
+    <div class="msg"><button class="msg-btn">Recordatorio 8</button><div class="msg-content">Nunca dejes de ser quien eres</div></div>
+  </section>
+
+  <section id="graciosos">
+    <h2>Mensadas 😆</h2>
+    <div class="msg"><button class="msg-btn">Mensada 1</button><div class="msg-content">Queso... queso derretido :3</div></div>
+    <div class="msg"><button class="msg-btn">Mensada 2</button><div class="msg-content">Recuerdas cómo nos dimos nuestro primer beso?...todo nervioso preguntando si besabas igual de lindo de como abrazas y es que...me encantan tus besos y tus abrazos, no tienes idea de lo que un abrazo tuyo significa para mi:c</div></div>
+    <div class="msg"><button class="msg-btn">Mensada 3</button><div class="msg-content">Cómo desapareció el costeño después del madrazo en la cabeza con la cajuelaxD :P</div></div>
+  </section>
+
+  <section id="perros">
+    <h2>Nuestros Hijos 🐶</h2>
+    <div class="gallery">
+      <img src="imagenes/hijos/1.jpeg">
+      <img src="imagenes/hijos/2.jpeg">
+      <img src="imagenes/hijos/3.jpeg">
+      <img src="imagenes/hijos/4.jpeg">
+      <img src="imagenes/hijos/5.jpeg">
+      <img src="imagenes/hijos/6.jpeg">
+      <img src="imagenes/hijos/7.jpeg">
+      <img src="imagenes/hijos/8.jpeg">
+      <img src="imagenes/hijos/9.jpeg">
+      <img src="imagenes/hijos/10.jpeg">
+      <img src="imagenes/hijos/11.jpeg">
+      <img src="imagenes/hijos/12.jpeg">
+      <img src="imagenes/hijos/13.jpeg">
+      <img src="imagenes/hijos/14.jpeg">
+      <img src="imagenes/hijos/15.jpeg">
+      <img src="imagenes/hijos/16.jpeg">
+      <img src="imagenes/hijos/17.jpeg">
+      <img src="imagenes/hijos/18.jpeg">
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2>Nosotros ❤️</h2>
+    <div class="gallery">
+      <img src="imagenes/nosotros/1.jpeg">
+      <img src="imagenes/nosotros/2.jpeg">
+      <img src="imagenes/nosotros/3.jpeg">
+      <img src="imagenes/nosotros/4.jpeg">
+      <img src="imagenes/nosotros/5.jpeg">
+      <img src="imagenes/nosotros/6.jpeg">
+      <img src="imagenes/nosotros/7.jpeg">
+      <img src="imagenes/nosotros/8.jpeg">
+      <img src="imagenes/nosotros/9.jpeg">
+      <img src="imagenes/nosotros/10.jpeg">
+      <img src="imagenes/nosotros/11.jpeg">
+      <img src="imagenes/nosotros/12.jpeg">
+      <img src="imagenes/nosotros/13.jpeg">
+      <img src="imagenes/nosotros/14.jpeg">
+      <img src="imagenes/nosotros/15.jpeg">
+    </div>
+  </section>
+
+  <section id="emergencias">
+    <h2>Lo más importante ❤️‍🩹</h2>
+    <p style="text-align:center; font-size:18px; margin-bottom:20px; color:white;">
+      Sé bien que este mundo aveces puede ser muy cruel, pero recuerda lo mejor que te ha dejado...esta es tu mayor fuente de amor e inspiración y algún día espero poder formar parte de ello, mientras tanto...
+      esto es lo que eres, lo que haces, la forma en la que amas, te expresas, la forma en la que siente y es tu mundo!!!
+    </p>
+
+    <div class="gallery">
+      <img src="imagenes/emergencias/1.jpeg">
+      <img src="imagenes/emergencias/2.jpeg">
+      <img src="imagenes/emergencias/3.jpeg">
+    </div>
+  </section>
+
+  <!-- SCRIPT ORIGINAL QUE YA FUNCIONABA -->
+  <script>
+    // Navegación
+    const links = document.querySelectorAll('nav a');
+    const sections = document.querySelectorAll('section');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const id = link.getAttribute('href');
+        const target = document.querySelector(id);
+
+        sections.forEach(s => s.classList.remove('active'));
+        target.classList.add('active');
+      });
+    });
+
+    // Mostrar AMOR al inicio
+    document.querySelector('#amor').classList.add('active');
+
+    // Lógica botones mensajes
+    const msgBtns = document.querySelectorAll('.msg-btn');
+
+    msgBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const allContents = document.querySelectorAll('.msg-content');
+
+        if (content.style.display === 'block') {
+          content.style.display = 'none';
+          return;
+        }
+
+        allContents.forEach(c => c.style.display = 'none');
+        content.style.display = 'block';
+      });
+    });
+  </script>
+
+</body>
+</html>
